@@ -3,6 +3,10 @@ build --nokeep_going --color=yes
 build --copt=-fPIC
 build --copt=-std=c++17
 
+# The CMake build finds cmake, the compiler and the libraries it links through
+# the caller's PATH, as it did before Bazel 9 gave actions a fixed one.
+build --noincompatible_strict_action_env
+
 build:debug -c dbg --strip="never"
 build:debug --copt=-g3
 build:debug --copt=-O0

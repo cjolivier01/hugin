@@ -5,7 +5,7 @@ Overview
 - Bazel produces a fully installed tree under `bazel-bin/hugin_all_install` with all binaries and data.
 
 Prerequisites
-- Bazel 6.0+ (Bazelisk works fine).
+- Bazel 9 (Bazelisk reads `.bazelversion`).
 - A C++17 compiler. Boost is no longer required when the toolchain provides `<filesystem>`; it is only used as a fallback on older compilers.
 - CMake and required system dependencies (wxWidgets, libpano13, vigra, exiv2, tiff, jpeg, png, zlib, fftw, lcms2, OpenGL, glew/epoxy, sqlite3, OpenEXR, etc.) installed on your system and findable by CMake.
 
